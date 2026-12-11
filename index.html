@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muros SP | Muros Pré-Moldados de Concreto e Fechamentos</title>
+    <meta name="description" content="Muros pré-moldados de concreto de alta resistência em São Paulo. Rapidez na instalação, durabilidade e melhor custo-benefício. Solicite seu orçamento pelo WhatsApp.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        display: ['"Oswald"', 'sans-serif'],
+                    },
+                    colors: {
+                        concrete: {
+                            50: '#f8f9fa',
+                            100: '#f1f3f5',
+                            200: '#e9ecef',
+                            300: '#dee2e6',
+                            400: '#ced4da',
+                            500: '#adb5bd',
+                            600: '#6c757d',
+                            700: '#495057',
+                            800: '#2b2d30',
+                            900: '#18191b',
+                        },
+                        brand: {
+                            yellow: '#f59e0b',
+                            amber: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .concrete-texture {
+            background-color: #18191b;
+            background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 0);
+            background-size: 24px 24px;
+        }
+    </style>
+</head>
+<body class="bg-concrete-50 text-concrete-900 antialiased selection:bg-brand-yellow selection:text-concrete-900">
+
+    <!-- Navbar -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-concrete-900/95 backdrop-blur-md border-b border-concrete-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 bg-brand-yellow rounded flex items-center justify-center text-concrete-900 font-display font-bold text-2xl tracking-tighter shadow-lg group-hover:scale-105 transition-transform">
+                        SP
+                    </div>
+                    <div>
+                        <span class="font-display text-2xl font-bold tracking-wider uppercase block leading-none">MUROS <span class="text-brand-yellow">SP</span></span>
+                        <span class="text-[11px] text-concrete-400 uppercase tracking-widest block mt-0.5">Pré-Moldados de Concreto</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-concrete-300">
+                    <a href="#vantagens" class="hover:text-brand-yellow transition-colors">Vantagens</a>
+                    <a href="#modelos" class="hover:text-brand-yellow transition-colors">Modelos</a>
+                    <a href="#obras" class="hover:text-brand-yellow transition-colors">Obras Realizadas</a>
+                    <a href="#orcamento" class="hover:text-brand-yellow transition-colors">Simulador</a>
+                </nav>
+
